@@ -37,3 +37,9 @@
 本项目原创代码以 MIT License 开源，Copyright © 2026 北极幸运星 Arctic Lucky Star。第三方组件与模型许可见仓库中的 `第三方许可.txt`。
 
 感谢使用星愿提词。
+
+
+## 安装包校验
+
+- 文件：`星愿提词-V3.5-Release-Setup.exe`
+- SHA-256：`31beccd529f5c1c0a3a40762ec10dd84c8f7533c0f7a97f75c8deedb7f71550f`
