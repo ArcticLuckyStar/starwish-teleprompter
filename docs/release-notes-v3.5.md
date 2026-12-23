@@ -24,7 +24,7 @@
 
 ## 安装
 
-1. 下载 `星愿提词-V3.5-Release-Setup.exe`。
+1. 下载 `Starwish-Teleprompter-V3.5-Release-Setup.exe`。
 2. 按向导安装，可自定义安装路径；默认创建开始菜单快捷方式，桌面快捷方式为可选项。
 3. 安装完成后从开始菜单或桌面启动。
 
@@ -41,5 +41,5 @@
 
 ## 安装包校验
 
-- 文件：`星愿提词-V3.5-Release-Setup.exe`
+- 文件：`Starwish-Teleprompter-V3.5-Release-Setup.exe`
 - SHA-256：`31beccd529f5c1c0a3a40762ec10dd84c8f7533c0f7a97f75c8deedb7f71550f`

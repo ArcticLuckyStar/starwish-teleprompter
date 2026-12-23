@@ -49,6 +49,8 @@
 ## 一、安装与启动
 
 > **下载最新安装包：** [GitHub Releases · Starwish Teleprompter](https://github.com/ArcticLuckyStar/starwish-teleprompter/releases/latest)
+>
+> GitHub Release 中的下载文件名：`Starwish-Teleprompter-V3.5-Release-Setup.exe`。
 
 1. 双击 **`星愿提词-V3.5-Release-Setup.exe`**，按安装向导操作。
 2. 安装向导默认建立**开始菜单快捷方式**；可选择勾选**桌面快捷方式**，并允许自定义软件安装路径。
