@@ -52,7 +52,7 @@
 >
 > GitHub Release 中的下载文件名：`Starwish-Teleprompter-V3.5-Release-Setup.exe`。
 
-1. 双击 **`星愿提词-V3.5-Release-Setup.exe`**，按安装向导操作。
+1. 双击 **`Starwish-Teleprompter-V3.5-Release-Setup.exe`**，按安装向导操作。
 2. 安装向导默认建立**开始菜单快捷方式**；可选择勾选**桌面快捷方式**，并允许自定义软件安装路径。
 3. 安装完成后，从开始菜单或桌面打开「星愿提词」。
 4. 首次启动时侧边栏显示「正在加载本地模型…」，约 **4–15 秒**后变成「本地引擎已就绪」（受电脑性能、磁盘冷热与安全软件扫描影响）。
@@ -69,7 +69,7 @@ cd starwish-teleprompter
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe download_models.py
-.venv\Scripts\python.exe toolsuild_web.py
+.venv\Scripts\python.exe tools\build_web.py
 .venv\Scripts\python.exe desktop.py
 ```
 
@@ -188,7 +188,7 @@ python -m venv .venv
 
 ### 安装包与卸载
 
-- 推荐使用 `星愿提词-V3.5-Release-Setup.exe` 安装。
+- 推荐使用 `Starwish-Teleprompter-V3.5-Release-Setup.exe` 安装。
 - 安装时默认创建开始菜单快捷方式；桌面快捷方式为可勾选项；安装路径可自定义。
 - 安装包内包含完整应用、文档与卸载器；卸载时可选是否删除本机数据。
 - 如果需要便携版，仍可用 `tools/build_desktop.py` 生成免安装 zip。
