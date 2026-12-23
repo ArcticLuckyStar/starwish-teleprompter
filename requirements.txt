@@ -1,0 +1,6 @@
+# 星愿提词 · 运行依赖（Python 3.10+，Windows x64 已验证）
+sherpa-onnx==2.0.4
+numpy>=2.0
+aiohttp>=3.9
+# 仅在重新生成前端拼音容错表（tools/build_pinyin_map.py）时需要
+pypinyin>=0.50

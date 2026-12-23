@@ -1,0 +1,41 @@
+星愿提词 桌面版 V3.5 Release（Starwish Teleprompter）· 第三方组件与许可说明
+==============================================
+
+本软件为本地离线应用，未修改下列第三方组件的许可条款。各组件的完整许可文本随其分发目录或包元数据提供。
+
+一、运行框架与界面
+- Python 3.14.10（Python Software Foundation License 2.0）
+  https://docs.python.org/3/license.html
+- PyInstaller 引导程序（GPL v2 with bootloader exception；仅用于生成可执行文件）
+  https://pyinstaller.org/en/stable/license.html
+- pywebview 6.2.1（BSD 3-Clause）
+  https://github.com/r0x0r/pywebview/blob/master/LICENSE
+- pythonnet 3.2.1 / clr-loader（MIT）
+  https://github.com/pythonnet/pythonnet/blob/master/LICENSE
+- Microsoft Edge WebView2 SDK 程序集（Microsoft 软件许可条款；WebView2 Runtime 由系统提供，不随本软件再分发）
+- bottle、proxy_tools、typing_extensions 等 pywebview 依赖（各自 MIT / BSD 许可）
+
+二、语音识别与网络服务
+- sherpa-onnx 2.0.4 / sherpa-onnx-core（Apache License 2.0）
+  https://github.com/k2-fsa/sherpa-onnx
+- NumPy 2.5.5（BSD 3-Clause）
+  https://numpy.org/doc/stable/license.html
+- aiohttp 3.14.5 及依赖 aiosignal、attrs、frozenlist、multidict、propcache、yarl、idna、aiohappyeyeballs（Apache 2.0 / MIT / BSD）
+  https://github.com/aio-libs/aiohttp
+
+三、语音模型
+- Zipformer 中文流式模型（sherpa-onnx-streaming-zipformer-zh-int8-2025-06-30）
+  来源：k2-fsa/sherpa-onnx 发布页 / Hugging Face（csukuangfj）
+- SenseVoice 多语种模型（sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2025-09-09）
+  来源：k2-fsa/sherpa-onnx 发布页 / Hugging Face（csukuangfj）；SenseVoice 由 FunAudioLLM 团队发布
+- 如对外再分发本软件或模型，请以对应模型页面标注的许可与署名要求为准。
+
+四、字体与素材
+- 应用内界面字体优先使用系统已安装的 HarmonyOS Sans SC / Microsoft YaHei UI / 系统无衬线字体，不再分发字体文件。
+- 应用图标为本项目使用 Pillow 绘制的原创图形。
+- 关于界面中的作者头像由作者（北极幸运星）本人提供，仅作为作者身份标识使用。
+
+五、其他
+- 若需各依赖包的完整许可文本，可在源码环境查看 .venv/Lib/site-packages 下各 *.dist-info 目录，或访问上述项目主页。
+
+© 2026 星愿提词 Starwish Teleprompter · 作者：北极幸运星 Arctic Lucky Star

@@ -1,0 +1,12 @@
+runtime/
+.venv/
+models/
+tmp/
+__pycache__/
+*.pyc
+tools/e2e/node_modules/
+tools/e2e/package-lock.json
+tests/audio/*.wav
+dist/
+build/
+assets/_*
